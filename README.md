@@ -25,4 +25,23 @@ First I used the ping command to make sure the machine was up and nmap to find o
 
 <img width="1427" height="913" alt="image" src="https://github.com/user-attachments/assets/9ddc3a61-e57e-4c35-b806-6923b1831c69" />
 
-ports 22(ssh) and 80(http) were open
+ports 22(ssh) and 80(http) were open </br>
+
+<h2>Directory Enumeration</h2>
+I found two directories worth checking </br>
+  1. panel
+  2. uploads
+<img width="1410" height="913" alt="image" src="https://github.com/user-attachments/assets/a5580000-1691-47a3-bd0b-259e59f86b86" />
+
+The panel directories allowed me to upload files
+<img width="1919" height="1054" alt="image" src="https://github.com/user-attachments/assets/69bf28dd-c519-46eb-ba4e-78b1700427ae" />
+
+And the uploads showed the uploaded files
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/11cfbaea-e181-4afc-9d6b-174227ad7583" />
+
+I used a reverse-shell script shipped with kali
+<img width="1661" height="883" alt="image" src="https://github.com/user-attachments/assets/6dea62d3-5f68-4c1b-acf6-37e8a5380447" />
+
+Before we upload it we had to add the LHOS and the LPORT
+<img width="1425" height="876" alt="image" src="https://github.com/user-attachments/assets/5e4dd9fe-5d64-403b-b494-938feb45a786" />
+I also had to change the file format to phtml so the site could accept it
