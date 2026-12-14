@@ -9,9 +9,9 @@ I  started the lab first
 <img width="1706" height="823" alt="Screenshot From 2026-12-14 18-10-08" src="https://github.com/user-attachments/assets/11d23054-7c9f-44b2-a423-4d3569d2c69e" />
 
 <h1>Start the Attacker machine</h1>
-For the attacher machine there are two options: </br>
-  1. The attacker machine provided bt tryhackme </br>
-  2. Use your own machine connectd by a VPN </br>
+For the attacker machine there are two options: </br>
+  1. The attacker machine provided by tryhackme </br>
+  2. Use your own machine connected by a VPN </br>
 I will be using a VPN
 </br>
 <img width="1470" height="910" alt="image" src="https://github.com/user-attachments/assets/87afdfa6-b5c5-498c-b099-bca1452d9e19" />
@@ -44,7 +44,7 @@ And the uploads showed the uploaded files
 I used a reverse-shell script shipped with kali </br>
 <img width="1661" height="883" alt="image" src="https://github.com/user-attachments/assets/6dea62d3-5f68-4c1b-acf6-37e8a5380447" />
 
-Before we upload it we had to add the LHOS and the LPORT </br>
+Before we upload it we had to add the LHOST and the LPORT </br>
 <img width="1425" height="876" alt="image" src="https://github.com/user-attachments/assets/5e4dd9fe-5d64-403b-b494-938feb45a786" />
 I also had to change the file format to phtml so the site could accept it </br>
 
@@ -61,12 +61,12 @@ After running the script, netcat caugt the conneciton <br>
 
 
 
-Before doing the privilege escalation, I upgraded to atty shell </br>
+Before doing the privilege escalation, I upgraded to a TTY shell </br>
 
 <b>Command: </b> python3 -c 'import pty; pty.spawn("/bin/bash")'
 </br>
 
-I used the find command to find the missconfigured USID bits
+I used the find command to find the misconfigured SUID bits
 
 <img width="1432" height="829" alt="image" src="https://github.com/user-attachments/assets/f448ebeb-9654-4279-9d3a-2a6743df2f2e" />
 
