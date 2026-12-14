@@ -39,9 +39,20 @@ The panel directories allowed me to upload files
 And the uploads showed the uploaded files
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/11cfbaea-e181-4afc-9d6b-174227ad7583" />
 
-I used a reverse-shell script shipped with kali
+## 3. Initial Access (Getting a Shell)
+
+I used a reverse-shell script shipped with kali </br>
 <img width="1661" height="883" alt="image" src="https://github.com/user-attachments/assets/6dea62d3-5f68-4c1b-acf6-37e8a5380447" />
 
-Before we upload it we had to add the LHOS and the LPORT
+Before we upload it we had to add the LHOS and the LPORT </br>
 <img width="1425" height="876" alt="image" src="https://github.com/user-attachments/assets/5e4dd9fe-5d64-403b-b494-938feb45a786" />
-I also had to change the file format to phtml so the site could accept it
+I also had to change the file format to phtml so the site could accept it </br>
+
+<h2>Getting shell</h2>
+
+I used netcat to listn for any connection<br>
+<img width="1732" height="971" alt="image" src="https://github.com/user-attachments/assets/8c5448d1-92b8-46cc-85b4-4132c761c0af" />
+
+After running the script, netcat caugt the conneciton <br>
+<img width="1405" height="925" alt="image" src="https://github.com/user-attachments/assets/8873b92b-cd6b-4f52-9fc5-8abe55fb52df" />
+
