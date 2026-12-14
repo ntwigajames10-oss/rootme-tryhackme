@@ -56,3 +56,27 @@ I used netcat to listn for any connection<br>
 After running the script, netcat caugt the conneciton <br>
 <img width="1405" height="925" alt="image" src="https://github.com/user-attachments/assets/8873b92b-cd6b-4f52-9fc5-8abe55fb52df" />
 
+## 4. Privilege Escalation
+</br>
+
+
+
+Before doing the privilege escalation, I upgraded to atty shell </br>
+
+<b>Command: </b> python3 -c 'import pty; pty.spawn("/bin/bash")'
+</br>
+
+I used the find command to find the missconfigured USID bits
+
+<img width="1432" height="829" alt="image" src="https://github.com/user-attachments/assets/f448ebeb-9654-4279-9d3a-2a6743df2f2e" />
+
+<h2>The Flag</h2>
+
+The final flag was located in the root directory in a file named root.txt
+
+</br>
+
+<img width="1313" height="833" alt="image" src="https://github.com/user-attachments/assets/f6fb3c01-21a7-4410-8d20-1197a77322b4" />
+
+
+
